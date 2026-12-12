@@ -5,7 +5,8 @@
 </div>
 
 <div align="center">
-Full Stack developer in development 
+Software Engineering Student and Full-Stack Systems Development Technician
+ 
 
 
 <img align="center" alt="Coragem" height="150" width="150" border-radios="30" src="https://gifs.eco.br/wp-content/uploads/2022/11/gifs-de-programador-29.gif">
@@ -13,14 +14,25 @@ Full Stack developer in development
 </div>
 
 ### Sobre
-Sou estudante de programação, atualmente focado em me aprimorar no vasto campo tecnológico. Minha formação profissional em programação de sistemas e web proporcionou-me uma base sólida, mas minha jornada é marcada por uma constante busca por conhecimento. Com uma mente curiosa, estou sempre explorando novas tecnologias e tendências, ávido por compreender as complexidades do mundo da TI.
+
+Desenvolvedor Full Stack e Engenheiro Software em formação, com foco no desenvolvimento de aplicações web e mobile. Tenho conhecimentos em React, React Native, TypeScript, Java, Spring Boot, JavaScript, Node.js, Python e Django, além de bancos de dados relacionais como MySQL e PostgreSQL.
+
+Busco transformar conhecimentos em soluções tecnológicas, desenvolvendo projetos que envolvem interfaces, APIs REST, lógica de negócio e integração com bancos de dados.
+
+Acredito no aprendizado contínuo e estou sempre explorando novas tecnologias, aprimorando minhas habilidades e buscando desafios que contribuam para minha evolução profissional.
+
+Meu objetivo é crescer como desenvolvedor, colaborar com equipes de tecnologia e participar da construção de soluções que gerem valor.
 
 
 ### About
 
-I am a programming student, currently focused on improving myself in the vast technological field. My professional training in systems and web programming provided me with a solid foundation, but my journey is marked by a constant search for knowledge. With a curious mind, I am always exploring new technologies and trends, eager to understand the complexities of the IT world.
+Full Stack Developer and Software Engineering student, focused on developing web and mobile applications. I have knowledge of React, React Native, TypeScript, Java, Spring Boot, JavaScript, Node.js, Python, and Django, as well as relational databases such as MySQL and PostgreSQL.
 
+I strive to turn knowledge into technological solutions by developing projects involving user interfaces, REST APIs, business logic, and database integration.
 
+I believe in continuous learning and am always exploring new technologies, improving my skills, and seeking challenges that contribute to my professional growth.
+
+My goal is to grow as a developer, collaborate with technology teams, and contribute to building solutions that deliver value.
 
 ## Hard Skills:
 <div align="center">
